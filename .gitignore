@@ -1,0 +1,14 @@
+# Ignore generated GNOME schema compilation output
+schemas/gschemas.compiled
+
+# Editor temp files
+*~
+*.swp
+*.swo
+
+# Logs and local caches
+*.log
+.cache/
+
+# VS Code workspace files
+.vscode/

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.minimal-monitor" path="/org/gnome/shell/extensions/minimal-monitor/">
+    <key name="show-cpu" type="b">
+      <default>true</default>
+      <summary>Show CPU telemetry</summary>
+      <description>If enabled, CPU load is rendered in the top bar widget.</description>
+    </key>
+
+    <key name="show-ram" type="b">
+      <default>true</default>
+      <summary>Show RAM telemetry</summary>
+      <description>If enabled, RAM usage is rendered in the top bar widget.</description>
+    </key>
+
+    <key name="show-network" type="b">
+      <default>true</default>
+      <summary>Show network telemetry</summary>
+      <description>If enabled, network upload/download speeds are rendered in the top bar widget.</description>
+    </key>
+
+    <key name="cpu-display-mode" type="s">
+      <default>'icon-value'</default>
+      <summary>CPU display mode</summary>
+      <description>Choose icon/value combination for the CPU telemetry indicator.</description>
+    </key>
+
+    <key name="ram-display-mode" type="s">
+      <default>'icon-value'</default>
+      <summary>RAM display mode</summary>
+      <description>Choose icon/value combination for the RAM telemetry indicator.</description>
+    </key>
+
+    <key name="network-display-mode" type="s">
+      <default>'icon-value'</default>
+      <summary>Network display mode</summary>
+      <description>Choose icon/value combination for the network telemetry indicator.</description>
+    </key>
+
+    <key name="panel-position" type="s">
+      <default>'right'</default>
+      <summary>Panel position</summary>
+      <description>Select which top bar section the unified widget should inhabit.</description>
+    </key>
+
+    <key name="panel-priority" type="i">
+      <default>1</default>
+      <summary>Panel priority</summary>
+      <description>Slot index within the chosen top bar zone used for ordering the indicator.</description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,8 @@
+{
+  "uuid": "minimal-monitor@local",
+  "name": "Minimal Monitor",
+  "description": "Unified top bar Internet Speed Meter and System Info Monitor.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.minimal-monitor"
+}
