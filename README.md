@@ -18,13 +18,15 @@ Run this from the extension root directory:
 ./install.sh
 ```
 
+Each time you update the extension files, re-run the same command and the script will copy the updated files and attempt to reload the extension automatically.
+
 To remove the extension from your local shell extensions directory:
 
 ```bash
 ./install.sh uninstall
 ```
 
-After installation, restart GNOME Shell with `Alt+F2` then `r`, or log out and log back in.
+If automatic reload is not available on your system, restart GNOME Shell with `Alt+F2` then `r`, or log out and log back in.
 
 ## Preferences
 
